@@ -1,0 +1,251 @@
+*{
+    margin: 0;
+}
+
+body{
+    background-color: rgb(242, 231, 231);
+}
+.card:hover{
+    background-color: white;
+    border-color: white;
+}
+
+.off{
+    font-size: 20px;
+    padding: 5px;
+    color: white;
+    background-color: rgba(24, 120, 204,0.6);
+    position: absolute;
+    bottom: 20px;
+    left: 5px;
+}
+
+.image{
+    position: relative;
+}
+.card
+{
+    display: inline-block;
+    margin-left: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    border: 10px solid  rgb(242, 231, 231);
+    border-radius: 10px;
+}
+.img
+{
+    border-radius: 20px;
+    height: 250px;
+    width: auto;
+}
+.box
+{
+    display: inline-block;
+}
+
+.restaurant
+{
+    position: relative;
+}
+
+.restaurant_name
+{
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.rating
+{
+    position: absolute;
+    right: 5px;
+    background-color: green;
+    color: white;
+    border-radius: 10px;
+    height: 20px;
+    width: auto;
+    padding: 3px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.foodinfo
+{
+    position: relative;
+    font-size: 15px;
+    color: rgb(127, 118, 118);
+}
+
+.extra
+{
+    position: relative;
+}
+
+.price
+{
+    position: absolute;
+    right: 5px;
+}
+
+.distance
+{
+    position: absolute;
+    right: 5px;
+}
+
+.location
+{
+    margin-top: 5px;
+    margin-bottom: 5px;
+    color: rgb(164, 154, 154)
+}
+
+.info
+{
+    font-weight: 1px;
+}
+
+.time
+{
+    color: brown;
+    font-size: 17px;
+}
+
+.distance{
+    font-size: 10px;
+    font-weight: bold;
+}
+
+/* Head */
+.first{
+    margin-left: 200px;
+}
+
+.brand{
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.searching{
+    width: 300px;
+    height: 30px;
+    border-radius: 5px;
+    margin-left: 50px;
+    position: relative;
+    bottom: 7px;
+    border-color: rgb(79, 75, 75);
+}
+.head{
+    background-color: white;
+}
+
+button:hover{
+    color: black;
+}
+button{
+    height: 50px;
+    width: 100px;
+    font-size: 17px;
+    background-color:white;
+    border: none;
+    border-radius: 15px;
+    color: rgb(86, 81, 81);
+    margin-left: 50px;
+    position: relative;
+    bottom: 5px;
+}
+
+.img3,.img4,.img5{
+    height: 40px;
+    width: 40px;
+}
+
+.dine,.del,.night{
+    position: relative;
+    bottom: 10px;
+    left: 5px;
+    font-size: 20px;
+    color: grey;
+}
+
+.delivary,.nightlife{
+    margin-left: 60px;
+}
+
+.first,.second{
+    margin-bottom: 10px;
+}
+
+.second{
+    padding-left: 200px;
+    padding-bottom: 5px;
+    position: sticky;
+    top: 0px;
+    background-color: white;
+}
+
+
+
+.third{
+    height: 400px;
+    background-color: rgb(227, 217, 217);
+}
+
+.a{
+    margin-left: 200px;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.collection{
+    font-size: 20px;
+}
+.note{
+    color: rgb(107, 104, 104);
+    margin-top: 25px;
+    font-size: 18px;
+}
+
+.allcollections:hover{
+    color: rgb(145, 13, 13);
+}
+.allcollections{
+    color: rgb(228, 14, 14);
+    margin-left: 25px;
+}
+
+.b{
+    display: inline-block;
+    position: relative;
+}
+
+.img6{
+    height: 300px;
+    width: auto;
+    border-radius: 10px;
+}
+
+.uppimg1{
+    margin-left: 200px;
+    position: relative;
+    cursor: pointer;
+}
+
+.spots{
+    position: absolute;
+    bottom: 40px;
+    left: 10px;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.numofplaces{
+    position: absolute;
+    bottom: 15px;
+    left: 10px;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+}

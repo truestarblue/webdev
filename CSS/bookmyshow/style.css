@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.logo{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(232, 74, 74);
+    padding: 2rem;
+    font-size: 1.3rem;
+}
+
+.left{
+    color: white;
+}
+
+.right button{
+    margin-left: 0.8rem;
+    font-size: 1.3rem;
+    background-color: rgb(232, 74, 74);
+    border: none;
+    color: white;
+    padding: 0.3rem;
+    cursor: pointer;
+}
+
+.search{
+    padding: 2rem 0rem;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(200, 197, 197);
+}
+
+.searching{
+    width: 400px;
+    max-width: 60%;
+    padding: 0.5rem;
+    border-radius: 10px;
+    border: none;
+}
+
+.search button{
+    margin-left: 0.5rem;
+    font-size: 2rem;
+    border-radius: 10px;
+    font-size: 1rem;
+    background-color: rgb(232, 74, 74);
+    color: white;
+    padding: 0.5rem;
+    border: none;
+}
+
+.hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    background-color: blue;
+}
+
+.hero > h2{
+    color: white;
+    font-size: 2rem;
+    background-color: black;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.hero > button{
+    background-color: red;
+    border: none;
+    font-size: 1rem;
+    padding: 5px;
+    color: white;
+    border-radius: 5px;
+    margin-top: 1rem;
+    cursor: pointer;
+}
+
+.mover{
+    text-align: center;
+    padding: 1rem;
+}
+
+.mover > h2{
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.images{
+    height: 400px;
+}
+
+.movie{
+    display: flex;
+    overflow-x: scroll;
+}
+.card{
+    border: .5rem solid grey;
+    background-color: grey;
+    text-align: center;
+    margin-left: 1rem;
+    border-radius: 5px;
+}
+
+.card > h3{
+    font-size: 1.2rem;
+}
+
+.bot{
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.bot > img{
+    max-width: 80%;
+    border-radius: 10px;
+}
+
+@media(max-width:650px)
+{
+   .logo{
+    flex-direction: column;
+    align-items: center;
+   } 
+
+   .right{
+    padding-top: 1rem;
+    display: flex;
+    flex-direction: column;
+   }
+
+   .movie{
+    flex-direction: column;
+    gap: 0.5rem;
+   }
+}

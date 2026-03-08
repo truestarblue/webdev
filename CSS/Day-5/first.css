@@ -1,0 +1,29 @@
+.first, .second, .third, .fourth {
+    vertical-align: top;
+}
+
+*{
+    margin: 0;
+}
+
+.first , .third{
+    display: inline-block;
+    height: 40vh;
+    width: 25vw;
+    background-color: red;
+}
+
+.second,.fourth{
+    display: inline-block;
+    height:40vh;
+    width: 60vw;
+    background-color: red;
+}
+
+.second,.fourth{
+    margin-left: 15vw;
+}
+
+.first,.second{
+    margin-bottom: 20vh;
+}

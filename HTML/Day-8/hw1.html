@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthReport</title>
+</head>
+<body>
+    <main>
+        <h1>Health Details Form</h1>
+        <fieldset>
+            <legend>Personal Information</legend>
+        <label for="name">Full Name:</label>
+        <input id="name" placeholder="Enter your name" type="text" name="fname">
+        <br><br>
+        <label for="dob">Date of birth:</label>
+        <input id="dob" type="date" name="dob">
+        <br><br>
+        <label for="gender">Gender:</label>
+        <select name="Gender" id="gender">
+            <option value="" disabled selected>Select</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+        </select>
+        <br><br>
+        <label for="phoneno">Phone Number:</label>
+        <input id="phoneno" name="phonenumber" type="tel">
+        <br><br>
+        </fieldset>
+        <fieldset>
+            <legend>Medical History</legend>
+        <label for="bldgrp">Blood Group:</label>
+        <select id="bldgrp" name="bloodgroup">
+            <option value="A+" >A+</option>
+            <option value="B+">B+</option>
+            <option value="AB-">AB-</option>
+        </select>
+        <br><br>
+        <label>Do you wear a contact lenses?</label>
+        <br>
+        <input id="1" name="lens?" type="radio">
+        <label for="1">Yes</label>
+        <br>
+        <input id="2" name="lens?" type="radio">
+        <label for="2">No</label>
+        <br><br>
+        <label for="premedcond">Pre-existing conditions:</label>
+        <br>
+        <textarea name="preexisitingmedicalconditions" id="premedcond" placeholder="List any pre-existing medical conditions"></textarea>
+        <br><br>
+        <label> Allergies:</label>
+        <br>
+        <input id="3" type="radio" name="allergies">
+        <label for="3">Pollen</label>
+        <br>
+        <input id="4" type="radio" name="allergies">
+        <label for="4">Peanuts</label>
+        <br>
+        <input id="5" type="radio" name="allergies">
+        <label for="5">Latex</label>
+        <br>
+        <input id="6" type="radio" name="allergies">
+        <label for="6">None</label>
+        <br><br>
+        <label for="cuurentmed">Current Medications:</label>
+        <br>
+        <textarea name="curentmedications" id="curentmed" placeholder="List any current medications"></textarea>
+        <br><br>
+        </fieldset>
+        <fieldset>
+        <legend>Emergency Contact</legend>
+        <label for="ename">Emergency Contact Name:</label>
+        <input id="ename" type="text" name="emergencycontanctname">
+        <br><br>
+        <label for="ephno">Emergency Contact Number:</label>
+        <input id="ephno" type="text" name="emergencycontactnumber">
+        <br><br>
+        <label for="relation">Relationship in Emergency Contact</label>
+        <input id="relation" name="relationship" type="text">
+        </fieldset>
+    </main>
+</body>
+</html>

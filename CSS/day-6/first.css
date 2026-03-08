@@ -1,0 +1,32 @@
+.container
+{
+    background-color: peachpuff;
+}
+
+.Box
+{
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+    margin-left: 10px;
+}
+
+.box1
+{
+    background-color: red;
+}
+
+.box2
+{
+    background-color: green;
+}
+
+.box3
+{
+    background-color: orange;
+}
+
+.box4
+{
+    background-color: pink;
+}

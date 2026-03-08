@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+}
+
+.container{
+    height: 1000px;
+    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* .first{
+    font-size: 50px;
+}
+
+.second{
+    font-size: 35px;
+} */
+
+.box{
+    height: 150px;
+    width: 150px;
+    border: 5px solid black;
+    margin: 5px;
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 50px;
+}
+
+.box1{
+    background-color: red;
+}
+
+.box2{
+    background-color: green;
+}
+
+.box3{
+    background-color: orange;
+}
+
+.box4{
+    background-color: blue;
+}
